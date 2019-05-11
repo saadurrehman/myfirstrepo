@@ -1,2 +1,4 @@
 /New folder
 *.txt
+config.bat
+node_modules
